@@ -1,0 +1,7 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=st10440448;AccountKey=4R9ReIB5y4SpX4WuW5jP3D+9yMAtYS3V0CvLE13/g971OsDnJqBwu6xyw++OBSPTts5iZ/pBVMvB+ASt7/aW3g==;EndpointSuffix=core.windows.net",
+        "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated"
+    }
+}
